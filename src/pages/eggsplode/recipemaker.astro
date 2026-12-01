@@ -1,5 +1,6 @@
 ---
 import "@styles/style.css";
+import "@fontsource-variable/nunito-sans";
 import "@styles/eggsplode.css";
 ---
 
@@ -35,26 +36,26 @@ import "@styles/eggsplode.css";
   </head>
   <body>
     <h1>
-      <a href="/">phorb</a>{" "}&gt;&gt;{" "}
-      <a href="/eggsplode/"
-        ><img src="/images/eggsplode_logo.png" alt="Bot icon" height="40" />{
-          " "
-        }
-        Eggsplode</a
-      >{" "}
+      <a href="/">phorb</a> &gt;&gt;{" "}
+      <a href="/eggsplode/">
+        <img src="/images/eggsplode_logo.png" alt="Bot icon" height="40" />{" "}
+        Eggsplode
+      </a>{" "}
       &gt;&gt;{" "}
-      <a class="bigger" href="/eggsplode/recipemaker/">Recipe Maker</a>
+      <a class="bigger" href="/eggsplode/recipemaker/">
+        Recipe Maker
+      </a>
     </h1>
     <p>
       Use this site to create recipes for the Eggsplode game!{" "}
-      <a href="https://github.com/iqnite/eggsplode/wiki/Recipes"
-        >Learn how it works</a
-      >
+      <a href="https://github.com/iqnite/eggsplode/wiki/Recipes">
+        Learn how it works
+      </a>
     </p>
 
     <h2>1. Choose your preferences</h2>
-    <label for="cards-per-player-input"
-      >Cards to hand out to each player: {" "}
+    <label for="cards-per-player-input">
+      Cards to hand out to each player:{" "}
     </label>
     <input
       id="cards-per-player-input"
@@ -66,7 +67,7 @@ import "@styles/eggsplode.css";
       value="8"
     />
     <br />
-    <label for="deck-size-input">Maximum deck size: {" "}</label>
+    <label for="deck-size-input">Maximum deck size: </label>
     <input
       id="deck-size-input"
       name="deck-size-input"
@@ -87,20 +88,22 @@ import "@styles/eggsplode.css";
         placeholder="Search cards"
       />
     </h3>
-    <p id="loading-text"><i>Loading cards…</i></p>
+    <p id="loading-text">
+      <i>Loading cards…</i>
+    </p>
     <div id="card-selection-div"></div>
-    <noscript
-      ><p>
-        <strong class="green"
-          >Please enable JavaScript to show available cards!</strong
-        >
-      </p></noscript
-    >
+    <noscript>
+      <p>
+        <strong class="green">
+          Please enable JavaScript to show available cards!
+        </strong>
+      </p>
+    </noscript>
 
     <h2>2. Copy the code</h2>
-    <button type="button" class="primary" id="copy-code-button"
-      >Click here to copy</button
-    >
+    <button type="button" class="primary" id="copy-code-button">
+      Click here to copy
+    </button>
     <details>
       <summary>Show JSON</summary>
       <pre class="multiline" id="recipe-code"></pre>
@@ -109,32 +112,34 @@ import "@styles/eggsplode.css";
     <h2>3. Enter the code in Eggsplode</h2>
     <ol>
       <li>
-        In Discord, send the{" "}<code>/start</code>{" "}command if you haven't
-        already.
+        In Discord, send the <code>/start</code> command if you haven't already.
       </li>
-      <li>Under{" "}<i>Recipe</i>, click on{" "}<i>Edit</i>.</li>
       <li>
-        Replace the code in the{" "}<i>Recipe Code (JSON)</i> text field with the
-        code you just copied. You can do this quickly by pressing{" "}
-        <kbd>Ctrl</kbd>+<kbd>A</kbd>, then{" "}<kbd>Ctrl</kbd>+<kbd>V</kbd>.
+        Under <i>Recipe</i>, click on <i>Edit</i>.
       </li>
-      <li>Click{" "}<i>Submit</i>{" "}to update the recipe.</li>
+      <li>
+        Replace the code in the <i>Recipe Code (JSON)</i> text field with the
+        code you just copied. You can do this quickly by pressing{" "}
+        <kbd>Ctrl</kbd>+<kbd>A</kbd>, then <kbd>Ctrl</kbd>+<kbd>V</kbd>.
+      </li>
+      <li>
+        Click <i>Submit</i> to update the recipe.
+      </li>
     </ol>
 
     <h2>4. Done! Now you can start the game.</h2>
 
     <p>
       You can also save recipes in the menu for later use by selecting one of
-      the{" "}<b>Custom Recipe</b>{" "}options. Learn more about this in the <a
-        href="https://github.com/iqnite/eggsplode/wiki/Recipe-Update">wiki</a
-      >.
+      the <b>Custom Recipe</b> options. Learn more about this in the{" "}
+      <a href="https://github.com/iqnite/eggsplode/wiki/Recipe-Update">wiki</a>.
     </p>
 
     <footer>
-      <a href="/eggsplode/install">Install</a>{" "}|{" "}
-      <a href="/eggsplode/github">GitHub</a>{" "}|{" "}
-      <a href="/eggsplode/discord">Discord server</a>{" "}|{" "}
-      <a href="/eggsplode/terms">Terms of Service</a>{" "}|{" "}
+      <a href="/eggsplode/install">Install</a> |{" "}
+      <a href="/eggsplode/github">GitHub</a> |{" "}
+      <a href="/eggsplode/discord">Discord server</a> |{" "}
+      <a href="/eggsplode/terms">Terms of Service</a> |{" "}
       <a href="/eggsplode/privacy">Privacy Policy</a>
     </footer>
 
